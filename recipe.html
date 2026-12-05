@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe | Sweet Slice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <h1>Sweet Slice</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#recipes">Recipes</a>
+      
+    </nav>
+  </header>
+
+  <main id="recipeDetails">
+
+    <!-- Sample recipe so you can see the structure (JavaScript will fill this in later) -->
+    <h2 id="recipeTitle">Chocolate Cake</h2>
+    <img id="recipeImage" src="images/chocolate-cake.jpg" alt="Chocolate cake">
+
+    <!-- QUICK INFO -->
+    <div id="quickInfo">
+      <p><strong>Prep time:</strong> 20 mins</p>
+      <p><strong>Bake time:</strong> 35 mins</p>
+      <p><strong>Serves:</strong> 8</p>
+      <p><strong>Difficulty:</strong> Easy</p>
+    </div>
+
+    <!-- INGREDIENTS -->
+    <section id="ingredients">
+      <h3>Ingredients</h3>
+
+      <label for="servings">Servings:</label>
+      <input type="number" id="servings" value="8" min="1">
+
+      <ul id="ingredientList">
+        <li><input type="checkbox"> 2 cups of white sugar</li>
+        <li><input type="checkbox"> 1 ½ cups all-purpose flour</li>
+        <li><input type="checkbox"> ¾ cup unsweetened cocoa powder</li>
+        <li><input type="checkbox"> 1 ½ teaspoons of baking powder</li>
+        <li><input type="checkbox"> 1 teaspoon of baking soda</li>
+        <li><input type="checkbox"> 1 teaspoon of salt</li>
+        <li><input type="checkbox"> 2 large eggs</li>
+        <li><input type="checkbox"> 1 cup of milk</li>
+        <li><input type="checkbox"> 1 cup of butter</li>
+        <li><input type="checkbox"> 2 teaspoons of vanilla extract</li>
+        <li><input type="checkbox"> 1/2 cup of vegetable oil</li>
+        <li><input type="checkbox"> 1 teaspoon of baking soda</li>
+        <li><input type="checkbox"> 1 cup of boiling water</li>
+
+      </ul>
+
+    </section>
+
+    <!-- STEPS -->
+    <section id="steps">
+      <h3>Method</h3>
+      <ol id="stepList">
+        <li><input type="checkbox"> Preheat the oven to 180°C.</li>
+        <li><input type="checkbox"> Stir sugar, flour, cocoa, baking powder, baking soda, and salt together in a large bowl.</li>
+        <li><input type="checkbox"> Add eggs, milk, oil and vanilla; mix for 2 minutes on medium speed with an electric mixer.</li>
+        <li><input type="checkbox"> Stir in boiling water (batter will be thin). </li>
+        <li><input type="checkbox"> Pour batter into prepared pans.</li>
+        <li><input type="checkbox"> Bake for 30-35 minutes or until a toothpick inserted in the center comes out clean.</li>
+        <li><input type="checkbox"> Cool for 10 minutes; remove from pans to wire racks. Cool completely.</li>
+        <li><input type="checkbox"> Frost with your favorite frosting and enjoy!</li>
+      </ol>
+      <p id="recipeTip"></p>
+    </section>
+
+    <a href="index.html" class="button">Back to all recipes</a>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Sweet Slice. Made with love and lots of butter.</p>
+  </footer>
+
+  <script src="js/recipes.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
